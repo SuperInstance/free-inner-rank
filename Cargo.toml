@@ -1,0 +1,12 @@
+[package]
+name = "free-inner-rank"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT"
+description = "Certified inner-rank intervals for matrices over a free algebra, by exact evaluation (Cohn)"
+repository = "https://github.com/SuperInstance/free-inner-rank"
+keywords = ["mathematics", "certificates"]
+categories = ["science", "mathematics"]
+
+[dependencies]
